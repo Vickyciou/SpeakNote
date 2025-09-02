@@ -1,0 +1,50 @@
+# Xcode
+build/
+DerivedData/
+*.moved-aside
+*.xcuserdatad
+*.xccheckout
+*.xcscmblueprint
+*.xcworkspace
+!default.xcworkspace
+
+# Swift Package Manager
+Packages/
+.swiftpm/
+.build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+# 如果你想保留 Podfile.lock，可以刪掉上面這行
+
+# Carthage
+Carthage/Build/
+
+# Playground
+timeline.xctimeline
+playground.xcworkspace
+
+# User settings
+*.xcuserdata/
+
+# Index / temporary files
+*.swp
+*.lock
+
+# SwiftUI previews
+*.preview-thumbnails
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Xcode Server
+IntegrationAssets/
+
+# Misc
+*.DS_Store
+*.log
+*.orig
